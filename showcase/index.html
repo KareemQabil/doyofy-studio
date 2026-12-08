@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Doyofy · From the envelope to the door — case study</title>
+<meta name="description" content="Doyofy (ضيوفي) — an Arabic-first invitation and guest-management prototype that carries one occasion from the invitation to the door. Product design and prototyping by Kareem Qabil.">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // ?export renders fixed 1400px modules for Behance / README images.
+  if (/[?&]export\b/.test(location.search)) document.documentElement.classList.add('export');
+</script>
+</head>
+<body>
+
+<a class="skip" href="#thread">Skip to the story</a>
+
+<!-- ───────────────────────── M01 · HERO ───────────────────────── -->
+<section class="m m--night m-hero" id="hero" data-module="01-hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <header class="topbar">
+      <img src="brand/doyofy-logo.svg" alt="Doyofy" class="logo" width="150" height="53">
+      <p class="eyebrow">Case study · Product design &amp; prototyping · 2026</p>
+    </header>
+    <div class="hero-copy">
+      <h1 id="hero-title">
+        <span class="ar" lang="ar" dir="rtl">من الظرف <em>إلى الباب.</em></span>
+        <span class="en">From the envelope to the door.</span>
+      </h1>
+      <p class="lede">An Arabic-first invitation and guest-management prototype that keeps one occasion connected — the card, the replies, the tables and the arrival.</p>
+    </div>
+    <ol class="hero-flow" aria-label="The occasion, read right to left like the product">
+      <li class="hf hf--1">
+        <figure class="phone"><img src="media/phone-guest-cover.webp" alt="Guest invitation cover: a sealed gold envelope for the wedding of Noura and Faisal, with an Open invitation button"></figure>
+        <p><b>01</b> <span lang="ar">الدعوة</span> The invitation</p>
+      </li>
+      <li class="hf hf--2">
+        <figure class="phone"><img src="media/phone-guest-rsvp.webp" alt="Guest reply form in Arabic: name field and two attendance choices"></figure>
+        <p><b>02</b> <span lang="ar">الرد</span> The reply</p>
+      </li>
+      <li class="hf hf--3">
+        <figure class="phone"><img src="media/phone-guest-pass.webp" alt="Guest confirmation: attendance confirmed, QR code and table for the reception team"></figure>
+        <p><b>03</b> <span lang="ar">الوصول</span> The arrival</p>
+      </li>
+      <svg class="hero-thread" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M1190 60 C 980 0, 820 120, 600 60 S 220 0, 10 60"/></svg>
+    </ol>
+    <footer class="hero-foot">
+      <span>Kareem Qabil</span>
+      <span>Working prototype · browser-local · main @ 0927cb6</span>
+      <span>Reads right to left, like the product</span>
+    </footer>
+  </div>
+</section>
+
+<!-- ───────────────────────── M02 · OVERVIEW ───────────────────────── -->
+<section class="m m--paper m-intro" id="overview" data-module="02-overview" aria-labelledby="intro-title">
+  <div class="wrap grid-intro">
+    <div>
+      <p class="kicker">Overview</p>
+      <h2 id="intro-title" class="display">The invitation is <em>the beginning,</em> not the whole job.</h2>
+      <p class="body-lg">Doyofy connects the expressive card with the quieter work that follows it: people, replies, tables and arrival. Every screen in this story is a real capture of the working prototype, using synthetic data.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Product design · UX · AI-assisted prototyping</dd></div>
+        <div><dt>Surfaces</dt><dd>Invitation studio · Guest view · Organizer workspace · Seating · Reception</dd></div>
+        <div><dt>Platform</dt><dd>Arabic RTL web app, phone to desktop, light &amp; dark</dd></div>
+        <div><dt>Status</dt><dd>Working prototype; data stays in the browser</dd></div>
+      </dl>
+    </div>
+    <figure class="intro-art">
+      <div class="disc" aria-hidden="true"></div>
+      <div class="phone phone--lg"><img src="media/phone-home.webp" alt="Doyofy home on a phone: a red hero reading 'Every joy deserves an invitation' above a fan of invitation cards"></div>
+      <figcaption lang="ar" dir="rtl">«كل فرحة تستحق دعوة.»</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ───────────────────────── M03 · PROBLEM ───────────────────────── -->
+<section class="m m--ivory m-problem" id="problem" data-module="03-problem" aria-labelledby="problem-title">
+  <div class="wrap">
+    <p class="kicker">The problem</p>
+    <h2 id="problem-title" class="display">One occasion. <em>Five places to keep it.</em></h2>
+    <div class="scatter" role="img" aria-label="Five separate tools — a design file, a message thread, a spreadsheet, a seating sketch and a door list — converge into one occasion record.">
+      <ul class="frag">
+        <li><b>Design file</b><span>what guests see</span></li>
+        <li><b>Message thread</b><span>who was invited</span></li>
+        <li><b>Spreadsheet</b><span>who replied, how many</span></li>
+        <li><b>Seating sketch</b><span>where they sit</span></li>
+        <li><b>Door list</b><span>who has arrived</span></li>
+      </ul>
+      <svg class="converge" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 50 C 200 50, 220 250, 400 250"/><path d="M0 150 C 200 150, 220 250, 400 250"/>
+        <path d="M0 250 L 400 250"/><path d="M0 350 C 200 350, 220 250, 400 250"/><path d="M0 450 C 200 450, 220 250, 400 250"/>
+      </svg>
+      <div class="one">
+        <img src="brand/doyofy-logo.svg" alt="" width="110" height="39">
+        <b>One occasion</b>
+        <span>invitation · parties · replies · tables · arrival</span>
+      </div>
+    </div>
+    <p class="note">A beautiful card does not, by itself, tell a host who replied, how many people need seats, or who has arrived. This framing comes from product logic and owner feedback — a design hypothesis, not interview findings.</p>
+  </div>
+</section>
+
+<!-- ───────────────────────── M04 · THE THREAD ───────────────────────── -->
+<section class="m m--night m-thread" id="thread" data-module="04-thread" aria-labelledby="thread-title">
+  <div class="wrap">
+    <div class="head-split">
+      <h2 id="thread-title" class="display">
+        <span class="ar" lang="ar" dir="rtl">عائلة واحدة. <em>ليلة كاملة.</em></span>
+        <span class="en">Follow one family through the whole night.</span>
+      </h2>
+      <p class="body-lg">The Al Harbi family — four people in the seed data — moves through four different screens. The same party record carries its count from the reply to the table to the door.</p>
+    </div>
+    <ol class="thread">
+      <li>
+        <p class="step"><b>01</b> Opened</p>
+        <figure class="crop crop--stack"><img src="media/crop-envelope.webp" alt="The sealed invitation envelope as the guest sees it"><img src="media/crop-party-opened.webp" alt="Host record: 'The invitation — opened. The guest opened it on 18 November, recorded by the platform.'"></figure>
+        <p class="cap">The platform records that the invitation was opened.</p>
+      </li>
+      <li>
+        <p class="step"><b>02</b> Replied</p>
+        <figure class="crop crop--light"><img src="media/crop-party-confirmed.webp" alt="Party drawer: Al Harbi family, 'Confirmed — 4 people coming, Table 1 — elders'"></figure>
+        <p class="cap">Four confirmed. The reply lands on the party, not on a loose name.</p>
+      </li>
+      <li>
+        <p class="step"><b>03</b> Seated</p>
+        <figure class="crop crop--ring"><img src="media/crop-seat-table1.webp" alt="Seating ring for Table 1 — elders showing 13 of 12 seats, marked one over"></figure>
+        <p class="cap">Table 1 now runs 13 of 12. It is flagged, not refused.</p>
+      </li>
+      <li>
+        <p class="step"><b>04</b> Arrived</p>
+        <figure class="crop"><img src="media/crop-gate-party.webp" alt="Reception: Al Harbi family, confirmed 4, arrived 2, table 1; how many entering now: 2; Record two people"></figure>
+        <p class="cap">Two already inside, two at the door. Reception records only who is here.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────────────────── M05 · CH1 INVITATION ───────────────────────── -->
+<section class="m m--black m-reveal" id="invitation" data-module="05-invitation" aria-labelledby="reveal-title">
+  <div class="wrap">
+    <p class="chapter"><b>01</b><span lang="ar">الدعوة</span> The invitation</p>
+    <div class="head-split">
+      <h2 id="reveal-title" class="display">
+        <span class="ar" lang="ar" dir="rtl">صُنعت <em>لتُفتح.</em></span>
+        <span class="en">Made to be opened.</span>
+      </h2>
+      <p class="body-lg">The envelope invites a gesture: lift, settle, reveal. The date and the reply stay one tap away the whole time, and reduced-motion settings show the card at rest.</p>
+    </div>
+    <ol class="film" aria-label="Five real frames of the normal-motion reveal">
+      <li><figure class="phone"><img src="media/phone-guest-cover.webp" alt="Frame 1: the sealed envelope"></figure><p>Seal</p></li>
+      <li><figure class="phone"><img src="media/phone-reveal-1.webp" alt="Frame 2: the card lifts out of the envelope"></figure><p>0.15 s · lift</p></li>
+      <li><figure class="phone"><img src="media/phone-reveal-2.webp" alt="Frame 3: the couple's names appear in the dark"></figure><p>0.8 s · names</p></li>
+      <li><figure class="phone"><img src="media/phone-reveal-3.webp" alt="Frame 4: the card settles on a soft pink field"></figure><p>2.3 s · settle</p></li>
+      <li><figure class="phone"><img src="media/phone-invitation-card.webp" alt="Frame 5: the complete floral wedding card"></figure><p>At rest</p></li>
+    </ol>
+    <p class="note note--dark">Real Chromium captures at 390 × 844. Frames 2–4 use normal motion, timed from the tap plus scheduling overhead; frames 1 and 5 show the cover before the tap and the card at rest.</p>
+  </div>
+</section>
+
+<!-- ───────────────────────── M06 · SIGNATURE & ITERATION ───────────────────────── -->
+<section class="m m--charcoal m-faces" id="signature" data-module="06-signature" aria-labelledby="faces-title">
+  <div class="wrap">
+    <div class="head-split">
+      <h2 id="faces-title" class="display display--md">
+        <span class="ar" lang="ar" dir="rtl">توقيع واحد <em>لكل مناسبة.</em></span>
+        <span class="en">One signature, every occasion.</span>
+      </h2>
+      <p class="body">One identity — <span lang="ar">«توقيع»</span> — dresses weddings, graduations, birthdays and openings across 13 occasion types. The card adapts its content; the family resemblance stays.</p>
+    </div>
+    <figure class="faces"><ul aria-label="Six ribbon-style invitation faces in red and ivory: a café opening, a birthday, an engagement, a wedding and two graduations"><li><img src="media/archive-face-1.webp" alt=""></li><li><img src="media/archive-face-2.webp" alt=""></li><li><img src="media/archive-face-3.webp" alt=""></li><li><img src="media/archive-face-4.webp" alt=""></li><li><img src="media/archive-face-5.webp" alt=""></li><li><img src="media/archive-face-6.webp" alt=""></li></ul><figcaption>Design-book preview from the repository · capture date unknown</figcaption></figure>
+    <div class="beforeafter">
+      <figure><img src="media/archive-candlelit-3d.webp" alt="Retired direction: the invitation inside a 3D candlelit hall with wine-red drapes"><figcaption><b>Before</b> · a 3D candlelit hall (retired)</figcaption></figure>
+      <div class="ba-copy">
+        <h3><span lang="ar">مشهد أقل، دعوة أكثر.</span> Less scenery. More invitation.</h3>
+        <p>Owner feedback moved the product from a 3D hall to flat colour fields with one motif. Three.js and its models left the build; the card kept the stage.</p>
+      </div>
+      <figure class="ba-phone"><div class="phone"><img src="media/phone-invitation-card.webp" alt="Current direction: the card on a flat pink field"></div><figcaption><b>Now</b> · flat field, card first</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── M07 · CH2 STUDIO ───────────────────────── -->
+<section class="m m--paper m-studio" id="studio" data-module="07-studio" aria-labelledby="studio-title">
+  <div class="wrap">
+    <p class="chapter"><b>02</b><span lang="ar">الاستوديو</span> The studio</p>
+    <div class="head-split">
+      <h2 id="studio-title" class="display">
+        <span class="ar" lang="ar" dir="rtl">الدعوة <em>دائمًا أمامك.</em></span>
+        <span class="en">The card never leaves the stage.</span>
+      </h2>
+      <p class="body-lg">On desktop the tools sit beside the card; on a phone the card takes the stage and the tools rise from below. Names appear on the live card as the host types.</p>
+    </div>
+    <div class="studio-art">
+      <figure class="browser"><i></i><img src="media/desk-editor.webp" alt="Desktop invitation editor: the wedding card on the left, content fields for names and invitation text on the right"></figure>
+      <figure class="phone phone--float"><img src="media/phone-editor-tools.webp" alt="Phone editor with the content tools expanded under the card"></figure>
+    </div>
+    <div class="stages">
+      <div class="stages-copy">
+        <h3>Three stages. A visible result.</h3>
+        <p>Occasion, design, details. An unfinished draft returns to the same stage with the same design and fields — and a saved draft is never confused with the published invitation guests see.</p>
+      </div>
+      <ol>
+        <li><figure class="phone phone--sm"><img src="media/phone-occasion.webp" alt="Stage 1: choose the occasion"></figure><p><b>1</b> Occasion</p></li>
+        <li><figure class="phone phone--sm"><img src="media/phone-create-design.webp" alt="Stage 2: choose a design"></figure><p><b>2</b> Design</p></li>
+        <li><figure class="phone phone--sm"><img src="media/phone-create-details.webp" alt="Stage 3: enter names, date and place"></figure><p><b>3</b> Details</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── M08 · CH3 GUESTS ───────────────────────── -->
+<section class="m m--ivory m-guests" id="guests" data-module="08-guests" aria-labelledby="guests-title">
+  <div class="wrap">
+    <p class="chapter"><b>03</b><span lang="ar">الضيوف</span> The guests</p>
+    <div class="head-split">
+      <h2 id="guests-title" class="display">
+        <span class="ar" lang="ar" dir="rtl">نعدّ الأشخاص، <em>ونحفظ العائلات.</em></span>
+        <span class="en">Count people. Keep families whole.</span>
+      </h2>
+      <p class="body-lg">The invitation party is the working unit. Allowed, confirmed and arrived counts stay distinct, and the next valid action sits beside the person it concerns.</p>
+    </div>
+    <div class="guests-art">
+      <figure class="loupe loupe--chips"><img src="media/crop-guest-chips.webp" alt="Filters with counts: all 40, no reply 12, confirmed 22, declined 6, not sent 3, without a table 4, need attention 12"><figcaption>Every filter carries its live count</figcaption></figure>
+      <figure class="browser"><i></i><img src="media/desk-guests.webp" alt="Desktop guest list with capacity bar, status filters, search and party rows"></figure>
+      <figure class="loupe loupe--row"><img src="media/crop-guest-row.webp" alt="A confirmed party without a table shows a 'Choose a table' button in its row"><figcaption>Confirmed but unseated → “choose a table”, right in the row</figcaption></figure>
+      <figure class="phone phone--float"><img src="media/phone-party.webp" alt="Party drawer on a phone: Al Harbi family, four coming, table 1, personal link, WhatsApp and SMS"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── M09 · HONEST STATES ───────────────────────── -->
+<section class="m m--paper m-states" id="states" data-module="09-states" aria-labelledby="states-title">
+  <div class="wrap">
+    <h2 id="states-title" class="display display--md">Honest states, <em>small words.</em></h2>
+    <div class="states">
+      <article>
+        <figure class="phone"><img src="media/phone-share-queue.webp" alt="Share queue: prepared WhatsApp and SMS messages; nothing is sent automatically"></figure>
+        <div><h3>Opening a message is not sending it.</h3><p>The share queue prepares WhatsApp or SMS messages. Progress is recorded only after the host confirms the manual send.</p></div>
+      </article>
+      <article>
+        <figure class="phone"><img src="media/phone-replies-unmatched.webp" alt="Replies from the general link waiting to be matched to a known party"></figure>
+        <div><h3>A reply still needs context.</h3><p>Answers from a general link are kept apart until they are matched to a known party — so counts never double.</p></div>
+      </article>
+      <article>
+        <figure class="phone"><img src="media/phone-guest-pass.webp" alt="Guest confirmation with a QR code, table and a clearly labelled Google Wallet preview"></figure>
+        <div><h3>A pass, honestly labelled.</h3><p>A confirmed personal guest gets a QR and table. The Wallet button is a preview in this build, and says so.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── M10 · CH4 TABLES ───────────────────────── -->
+<section class="m m--night m-seating" id="seating" data-module="10-seating" aria-labelledby="seating-title">
+  <div class="wrap">
+    <p class="chapter"><b>04</b><span lang="ar">الطاولات</span> The tables</p>
+    <div class="head-split">
+      <h2 id="seating-title" class="display">
+        <span class="ar" lang="ar" dir="rtl">نُنبّه، <em>ولا نمنع.</em></span>
+        <span class="en">Warn. Don't block.</span>
+      </h2>
+      <p class="body-lg">Capacity stays visible on every table. An over-full table is still seated and surfaced with two ways out: move a party, or raise the capacity. The host decides.</p>
+    </div>
+    <div class="seat-art">
+      <figure class="seat-map"><img src="media/crop-seat-map.webp" alt="Hall view: 48 of 82 seats occupied, eight tables with capacity rings, Table 1 highlighted at 13 of 12"></figure>
+      <figure class="seat-warn"><img src="media/crop-seat-warning.webp" alt="Warning: Table 1 is over capacity, 13 people for 12 seats; actions: show the table, raise capacity"></figure>
+      <figure class="phone phone--float"><img src="media/phone-seating.webp" alt="Tables view on a phone with the same capacity rings"></figure>
+    </div>
+    <p class="note note--dark">A party-to-table planner, not a measured floor plan — the product says so on the map itself.</p>
+  </div>
+</section>
+
+<!-- ───────────────────────── M11 · CH5 DOOR ───────────────────────── -->
+<section class="m m--gold m-door" id="arrival" data-module="11-arrival" aria-labelledby="door-title">
+  <div class="wrap">
+    <p class="chapter"><b>05</b><span lang="ar">الاستقبال</span> The door</p>
+    <div class="head-split">
+      <h2 id="door-title" class="display">
+        <span class="ar" lang="ar" dir="rtl">العائلة قد تصل <em>على دفعات.</em></span>
+        <span class="en">A family may arrive in parts.</span>
+      </h2>
+      <div class="sum" aria-label="Two inside plus two at the door equals four confirmed">
+        <span><b>2</b>inside</span><i>+</i><span><b>2</b>at the door</span><i>=</i><span><b>4</b>confirmed</span>
+      </div>
+    </div>
+    <ol class="door short">
+      <li><figure class="phone"><img src="media/phone-gate.webp" alt="Reception home: a large Scan QR button and a search field"></figure><p><b>Find</b> Scan, or search by name, phone or code.</p></li>
+      <li><figure class="phone"><img src="media/phone-gate-search.webp" alt="Search results for 'Al Harbi': one family with two arrived, one person who declined"></figure><p><b>Match</b> Declines and partial arrivals are visible before anyone taps.</p></li>
+      <li><figure class="phone"><img src="media/phone-gate-party.webp" alt="Al Harbi family: confirmed four, arrived two; how many entering now: two"></figure><p><b>Record</b> Count only who is here now. The rest can follow.</p></li>
+    </ol>
+    <p class="note">Camera scanning is simulated in this prototype; corrections are part of the task, not an afterthought.</p>
+  </div>
+</section>
+
+<!-- ───────────────────────── M12 · ROLES ───────────────────────── -->
+<section class="m m--paper m-roles" id="roles" data-module="12-roles" aria-labelledby="roles-title">
+  <div class="wrap">
+    <div class="head-split">
+      <h2 id="roles-title" class="display display--md">
+        <span class="ar" lang="ar" dir="rtl">مناسبة واحدة، <em>أيادٍ كثيرة.</em></span>
+        <span class="en">One occasion, many hands.</span>
+      </h2>
+      <p class="body">Each role sees the same occasion through a different door. Permissions live in the domain and service layer — the UI explains them, the services refuse what a role cannot do.</p>
+    </div>
+    <ul class="roles">
+      <li><figure class="phone phone--sm"><img src="media/phone-overview.webp" alt="Organizer overview: countdown, progress and counts"></figure><h3>Host</h3><p>Creates, publishes, exports and controls the occasion.</p></li>
+      <li><figure class="phone phone--sm"><img src="media/phone-guests.webp" alt="Guest list on a phone"></figure><h3>Coordinator</h3><p>Works guests, seating and arrival — without publishing, deleting or exporting.</p></li>
+      <li><figure class="phone phone--sm"><img src="media/phone-catering.webp" alt="Catering view with meal totals"></figure><h3>Caterer</h3><p>Owns the food report and menu; sees guests and tables read-only.</p></li>
+      <li><figure class="phone phone--sm"><img src="media/phone-gate-search.webp" alt="Reception mode: search results with partial arrival"></figure><h3>Reception</h3><p>A focused mode: find a party, record partial arrivals, undo mistakes.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────────────────────── M13 · SYSTEM ───────────────────────── -->
+<section class="m m--ivory m-system" id="system" data-module="13-system" aria-labelledby="system-title">
+  <div class="wrap">
+    <p class="chapter"><b>06</b><span lang="ar">النظام</span> The system</p>
+    <div class="head-split">
+      <h2 id="system-title" class="display display--md">
+        <span class="ar" lang="ar" dir="rtl">شخصية في الدعوة، <em>هدوء في الأدوات.</em></span>
+        <span class="en">Character in the card. Calm in the tools.</span>
+      </h2>
+      <p class="body">Celebration at the entrance, editorial clarity in the workspace, a quieter evening tone at the door. Values below are read from the shipped tokens, not from older proposals.</p>
+    </div>
+  </div>
+  <div class="wrap grid-system">
+    <div class="sys-copy">
+      <img src="brand/doyofy-logo.svg" alt="Doyofy logo" class="sys-logo" width="230" height="82">
+      <ul class="swatches" aria-label="Brand tokens">
+        <li style="--c:#C7A661"><b>Gold</b>#C7A661</li>
+        <li style="--c:#F2EAD9"><b>Ivory</b>#F2EAD9</li>
+        <li style="--c:#E4D5B4"><b>Beige</b>#E4D5B4</li>
+        <li style="--c:#BC4749"><b>Red</b>#BC4749</li>
+        <li style="--c:#2EB7B7"><b>Turquoise</b>#2EB7B7</li>
+        <li style="--c:#262626"><b>Charcoal</b>#262626</li>
+      </ul>
+      <div class="type">
+        <p class="type-display" lang="ar" dir="rtl">كل فرحة تستحق دعوة.</p>
+        <p class="type-meta">Readex Pro — display</p>
+        <p class="type-ui" lang="ar" dir="rtl">الأسماء، والردود، والطاولات، وتفاصيل الحضور.</p>
+        <p class="type-meta">IBM Plex Sans Arabic — interface · 44 px touch targets · 8 / 12 radii · 4 px grid</p>
+      </div>
+    </div>
+    <figure class="split" aria-label="The same organizer overview in light and dark appearance">
+      <img src="media/desk-overview.webp" alt="Organizer overview, light appearance">
+      <img src="media/desk-overview-dark.webp" alt="Organizer overview, dark appearance" class="split-dark">
+      <figcaption><span>Light</span><span>Dark</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ───────────────────────── M14 · RESPONSIVE ───────────────────────── -->
+<section class="m m--night m-resp" id="responsive" data-module="14-responsive" aria-labelledby="resp-title">
+  <div class="wrap">
+    <div class="head-split">
+      <h2 id="resp-title" class="display display--md">Same occasion. <em>Three working distances.</em></h2>
+      <p class="body">The layout follows the viewport: a desk for planning, a tablet for seating, a phone at the door. Captured at 1440 × 900, 768 × 1024 and 390 × 844.</p>
+    </div>
+    <div class="resp-art">
+      <figure class="browser browser--dark"><i></i><img src="media/desk-seating.webp" alt="Tables view on desktop"></figure>
+      <figure class="tablet"><img src="media/tablet-seating.webp" alt="Tables view on tablet"></figure>
+      <figure class="phone"><img src="media/phone-seating.webp" alt="Tables view on phone"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── M15 · ENGINEERING & HONESTY ───────────────────────── -->
+<section class="m m--paper m-eng" id="engineering" data-module="15-engineering" aria-labelledby="eng-title">
+  <div class="wrap">
+    <p class="chapter"><b>07</b><span lang="ar">الهندسة</span> Under the hood</p>
+    <h2 id="eng-title" class="display display--md">Separate the rules <em>from the screens.</em></h2>
+    <div class="grid-eng">
+      <div class="arch" role="img" aria-label="Architecture: organizer, guest and reception interfaces use domain rules and typed service contracts; a local browser implementation is active; remote adapters exist but are not selected.">
+        <div class="layer"><b>Interfaces</b><span>Organizer · Studio · Guest · Reception</span></div>
+        <div class="layer"><b>Domain rules</b><span>Parties · counts · seating · roles &amp; permissions</span></div>
+        <div class="layer"><b>Typed service contracts</b><span>One API, swappable implementations</span></div>
+        <div class="layer-row">
+          <div class="layer layer--on"><b>Local runtime</b><span>Browser storage · active</span></div>
+          <div class="layer layer--off"><b>Remote adapters</b><span>Written · not selected</span></div>
+        </div>
+        <div class="layer layer--engine"><b>Invitation engine</b><span>Cards · motion · reveal · audio — behind its own boundary</span></div>
+        <p class="stack">React 19 · TypeScript · esbuild · GSAP · Lottie · Playwright</p>
+      </div>
+      <div class="truth">
+        <div>
+          <h3>Working in this build</h3>
+          <ul class="yes">
+            <li>Three-stage creation with draft recovery</li>
+            <li>Party-level guest list, filters and CSV export</li>
+            <li>Seating with capacity warnings</li>
+            <li>Reception with partial arrival and undo</li>
+            <li>Roles and permissions, light &amp; dark, RTL</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Simulated, and labelled</h3>
+          <ul class="no">
+            <li>Replies from shared links don't reach the host</li>
+            <li>WhatsApp / SMS open a prepared message</li>
+            <li>Checkout, camera scanning, Wallet issuance</li>
+            <li>Uploaded audio stays on the device</li>
+          </ul>
+        </div>
+        <p class="verify"><b>Recorded 7 Dec 2026 · main @ 0927cb6</b> 173/173 unit · 49/49 DOM · 231/231 release-gate screens · 29/29 phone journey · 70/70 contrast pairs. Automated checks — not a usability study.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── M16 · REFLECTION & CREDITS ───────────────────────── -->
+<section class="m m--black m-end" id="credits" data-module="16-credits" aria-labelledby="end-title">
+  <div class="wrap">
+    <h2 id="end-title" class="display">Design the card. <em>Respect everything after it.</em></h2>
+    <ol class="learn">
+      <li><b>Visual richness needs a job.</b> Celebration belongs where the occasion begins; data and corrections need room to work.</li>
+      <li><b>Convenience needs honest states.</b> A prepared message, a local reply and a preview pass must never look like a finished transaction.</li>
+      <li><b>Test the whole occasion.</b> Next: observe hosts and reception staff on real tasks before claiming outcomes.</li>
+      <li><b>Make the shared state real.</b> Server authorization, durable data and cross-device replies are the next build.</li>
+    </ol>
+    <footer class="credits">
+      <img src="brand/doyofy-logo.svg" alt="Doyofy" class="logo" width="150" height="53">
+      <div>
+        <p><b>Kareem Qabil</b> — product design &amp; AI-assisted prototyping</p>
+        <p>github.com/KareemQabil/doyofy-studio</p>
+        <p class="fine">All screens are real captures of the prototype with synthetic data. Diagrams and layout are editorial. Fonts: Readex Pro, IBM Plex Sans Arabic, Cormorant Garamond (SIL OFL).</p>
+      </div>
+      <img src="brand/kareem-lime.svg" alt="Kareem Qabil signature" class="sig" width="64" height="69">
+    </footer>
+  </div>
+</section>
+
+</body>
+</html>
