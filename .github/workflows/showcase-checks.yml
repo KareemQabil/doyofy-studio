@@ -1,0 +1,43 @@
+name: Showcase checks
+on:
+  pull_request:
+    paths:
+      - 'README*.md'
+      - 'CONTRIBUTING.md'
+      - 'docs/**'
+      - 'showcase/**'
+      - '.github/workflows/showcase-checks.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'README*.md'
+      - 'docs/**'
+      - 'showcase/**'
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+      - name: Local links and images resolve
+        run: node showcase/tools/check-links.mjs
+      - name: Showcase media provenance is complete
+        run: |
+          python3 - <<'PY'
+          import csv, pathlib, re, sys
+          media = pathlib.Path('showcase/media')
+          listed = {r['file'] for r in csv.DictReader(open(media / 'PROVENANCE.csv'))}
+          files = {p.name for p in media.glob('*.webp')}
+          used = set(re.findall(r'media/([\w.-]+\.webp)', pathlib.Path('showcase/index.html').read_text() + pathlib.Path('showcase/cover.html').read_text()))
+          problems = sorted((files - listed) | (used - files))
+          print(f'{len(files)} media files, {len(listed)} provenance rows, {len(used)} used by the reader')
+          if problems:
+              print('missing provenance or file:', problems); sys.exit(1)
+          PY

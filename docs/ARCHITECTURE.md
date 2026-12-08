@@ -1,3 +1,5 @@
+> **Status (8 December 2026):** this page describes the invitation **engine** as designed in October 2026. Its wizard (five steps) and Three.js candlelit-hall sections are historical: `main` now creates events in three stages and uses flat scenes. For the current application layers (features → domain → typed services → local runtime, engine behind its own boundary), see the [case study](case-study/README.md#10-under-the-hood).
+
 # Architecture
 
 The product is the canonical **Invitation Studio** flow. Underneath, a small composable engine separates every layer, so cards, scenes, reveals, finales and audio are LEGO pieces.
