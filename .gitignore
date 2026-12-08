@@ -24,3 +24,4 @@ review/screenshots-or-captures/journey/*.png
 
 # agent worktrees (local only)
 .claude/worktrees/
+showcase/out/

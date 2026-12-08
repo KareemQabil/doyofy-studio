@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Doyofy — cover</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Cover / social-preview canvas. Sized by the viewport: 808×632 (Behance) or 640×320 (GitHub social). */
+  html, body { height: 100%; margin: 0; }
+  .cv { position: relative; height: 100vh; overflow: hidden; color: var(--ivory);
+        background: radial-gradient(120% 90% at 80% 0%, #2e271d 0%, #171513 60%); }
+  .cv::before { content: ""; position: absolute; inset: 0; opacity: .06; background: url(brand/pattern-grid-gold.svg) 0 0 / 9vw auto repeat; }
+  .cv .logo { position: absolute; top: 5.2vh; left: 5vw; width: 13vw; }
+  .cv .tag { position: absolute; top: 6.4vh; right: 5vw; font: 500 1.35vw var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--muted-d); }
+  .cv h1 { position: absolute; top: 15vh; left: 0; right: 0; text-align: center; margin: 0; }
+  .cv h1 .ar { display: block; font: 700 9.2vw/1.1 var(--ar); white-space: nowrap; }
+  .cv h1 .ar em { font-style: normal; color: var(--gold); }
+  .cv h1 .en { display: block; font: italic 400 3.9vw/1.2 var(--serif); margin-top: .4vh; }
+  .cv .row { position: absolute; left: 0; right: 0; bottom: -9vh; display: flex; flex-direction: row-reverse; justify-content: center; gap: 4.6vw; }
+  .cv .phone { width: 23vw; padding: .75vw; border-radius: 3.6vw; }
+  .cv .phone img { border-radius: 2.9vw; }
+  .cv .phone:nth-child(2) { transform: translateY(-5vh); }
+  .social h1 { top: 13vh; }
+  .social h1 .ar { font-size: 7.6vw; }
+  .social h1 .en { font-size: 3.2vw; }
+  .social .row { bottom: -32vh; }
+  .social .phone { width: 15vw; }
+  .social .meta { position: absolute; left: 0; right: 0; bottom: 9vh; text-align: center; font: 500 1.7vw var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted-d); }
+  .meta { display: none; }
+</style>
+</head>
+<body>
+<main class="cv" id="cv">
+  <img src="brand/doyofy-logo.svg" alt="Doyofy" class="logo">
+  <p class="tag">Case study · 2026</p>
+  <h1><span class="ar" lang="ar" dir="rtl">من الظرف <em>إلى الباب.</em></span><span class="en">From the envelope to the door.</span></h1>
+  <div class="row">
+    <div class="phone"><img src="media/phone-guest-cover.webp" alt=""></div>
+    <div class="phone"><img src="media/phone-guest-rsvp.webp" alt=""></div>
+    <div class="phone"><img src="media/phone-guest-pass.webp" alt=""></div>
+  </div>
+  <p class="meta">Arabic-first invitation &amp; guest-management prototype · Kareem Qabil</p>
+</main>
+<script>if (/[?&]social\b/.test(location.search)) document.getElementById('cv').classList.add('social');</script>
+</body>
+</html>

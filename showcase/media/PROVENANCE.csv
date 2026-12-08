@@ -1,0 +1,54 @@
+file,source,source_sha256,operation,pixels,commit,note
+phone-home.webp,captures/phone-home.png,38aaefeae7232360f373dc9fee5829d598d1d8980885f3b32ac6df8bd07f5f21,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-guest-cover.webp,captures/phone-guest-cover.png,2a4603b96712107a20310c57f1f9a4f1ee338de34dc8c04c3f2fd2021288aa6c,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-reveal-1.webp,captures/phone-reveal-1.png,3e3605eb0a77eaf2d2cb238f9c9618c58e7f9a4e4f04e37f9943dcfd3e62e872,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-reveal-2.webp,captures/phone-reveal-2.png,7dbc95df6cf6d826da49948900b1d096ffb8823cd74613e75b93c2a58642a4bc,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-reveal-3.webp,captures/phone-reveal-3.png,96a44a5f05d243e89c9086c11f2935c4d4f83d6625f359b8068fde5f77a0e2c0,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-invitation-card.webp,captures/phone-invitation-card.png,dfc1d69a6c6a01359eefde7f7729d0eb8c985ea4edf253b67107b62a6e2b32d0,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-guest-rsvp.webp,captures/phone-guest-rsvp.png,ec52cf47f4fdebdb81ac00968f1a12b1b2375d3406098a08e15cffae67ed057e,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-guest-pass.webp,captures/phone-guest-pass.png,223c74ef74ff0d3691d3deeb995546c7ccf1e24967a609cbb5c063c88257c567,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-gate.webp,captures/phone-gate.png,6512727b8358978d3598d9a86c8a864000a6590841ae5fafdf0847e6f4400a78,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-gate-search.webp,captures/phone-gate-search.png,1c55344b898081f10aa5aefb0b274344982055f7b372a3bb8e1c1d0ee60440a5,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-gate-party.webp,captures/phone-gate-party.png,66e53c9e63c3d68a84f2863b838a4e649b6473e298c915a5e1a590cc32da1215,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-party.webp,captures/phone-party.png,ddcf2343835bc555831064c94bafa4572f6f7a5006caba08dad15c06bbaeb8ec,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-seating.webp,captures/phone-seating.png,fa3b224ca9e25d724d2feeb5d3041e6095e2a9b317a2c79c5bb1938f11eb9e63,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-overview.webp,captures/phone-overview.png,45a5f0981d4bba33cfdec11c4082e8be61c2e8413c963f829a51cbf8dfa189aa,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-overview-dark.webp,captures/phone-overview-dark.png,650cd1158a425fe517695be87634aaab7809f47d3f49fe7b2d6e5a5b9622420f,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-catering.webp,captures/phone-catering.png,630eb7756ba9123222b9412014f07f0658fda0d9a998437c08929a4c9621ba7a,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-editor-tools.webp,captures/phone-editor-tools.png,4cb9a1e43b166752fb05085b751bd2ed983b4cb4a8f3c5fd8969f39b32ecc353,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-create-design.webp,captures/phone-create-design.png,6136105b3e608747d6ccc54992318df435efc3685a098079cbfba194a78d373b,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-create-details.webp,captures/phone-create-details.png,1d5f38c4c340fa1af062d8f4607ce239090d8e485eb8e6ca9647c5a74800bd98,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-occasion.webp,captures/phone-occasion.png,dc836e28eb843ab1ff6ca8b8d4097b401a581b020330f90f2ab77bc894a4e328,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-share-queue.webp,captures/phone-share-queue.png,e7846f3bd17e601daf05e1aec7ecbe1866389d5161332a4b03a1713963501c63,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-templates.webp,captures/phone-templates.png,e75b4739c6599e1ba3bbbbd0dcf75b48542fecbab8f254dd4f81771769449024,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-guests.webp,captures/phone-guests.png,e85ed87f040002f8aaf5cb9c5be62baf062887607f03bacd788ac04e55ab7621,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+phone-replies-unmatched.webp,captures/phone-replies-unmatched.png,7994a6772ce76e5da8bb2e246f638c1ad62ef12a5ecce4e5bb69f4bb8331961c,full,780x1688,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-overview.webp,captures/desk-overview.png,87da5761965b97ecd0391b3e59d0e4b72340973838fa1d05b3453731bab456ed,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-overview-dark.webp,captures/desk-overview-dark.png,49a7b45e6475bcd5a1c00d52e45bffea186647a2aa873ffd762c77a84562ab4b,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-editor.webp,captures/desk-editor.png,1deb3f9805c9efa75ba269314d98d019b118280d74e3777125bcd79869d5f3f6,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-guests.webp,captures/desk-guests.png,e6f8ba0ae463425af36586f243dbbe6649ecc87d876bd39e3c5d5bfe30643399,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-seating.webp,captures/desk-seating.png,a904b6997e50eb48f517132f567465e1cc6eb95d437644a21126e667929e330a,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-gate-search.webp,captures/desk-gate-search.png,643520cd7454004f6d2dd8eb8f4bdcf27a0d003c71e8cfd52e0bb20df4e01141,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-replies-unmatched.webp,captures/desk-replies-unmatched.png,34c927065f27af19fd394b87525f2374a58520c37af3180f9ab54c2d05b9297e,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-catering.webp,captures/desk-catering.png,20b93474fb79adc983a57b36ae84a6666b157d97e1927c9ac867371b027cfac4,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-home.webp,captures/desk-home.png,867ff7e149ccfce5257c2318162ad8b386b7af82b071bf4e23ebff5a7d4528f8,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+desk-share-queue.webp,captures/desk-share-queue.png,dc27d288140eb0a64a2f6c557d79bf51ea098c379449c0aec87206f2aa3d16f7,full,2880x1800,0927cb63de2ee6e1912a3822368006aff21bf485,
+tablet-overview.webp,captures/tablet-overview.png,3f3cd6de0dbb5ea551d4b54e66d1a11e5f8ebc2f69725b1ba2dad6105a31e60e,full,1536x2048,0927cb63de2ee6e1912a3822368006aff21bf485,
+tablet-seating.webp,captures/tablet-seating.png,aebaed2b3e0cf24d9caafe0c8bf3d2f7c2504cd0403692568bb02d5b06432843,full,1536x2048,0927cb63de2ee6e1912a3822368006aff21bf485,
+tablet-editor.webp,captures/tablet-editor.png,d5b2e35d8b39284523bf4d56db70aeaee22470748ea1fcb640038ab11b668c15,full,1536x2048,0927cb63de2ee6e1912a3822368006aff21bf485,
+crop-party-confirmed.webp,captures/phone-party.png,ddcf2343835bc555831064c94bafa4572f6f7a5006caba08dad15c06bbaeb8ec,"crop 140,190,620,470",620x470,0927cb63de2ee6e1912a3822368006aff21bf485,"Al Harbi party: four confirmed, Table 1"
+crop-party-opened.webp,captures/phone-party.png,ddcf2343835bc555831064c94bafa4572f6f7a5006caba08dad15c06bbaeb8ec,"crop 20,670,740,140",740x140,0927cb63de2ee6e1912a3822368006aff21bf485,"Invitation opened on 18 November, recorded by the platform"
+crop-seat-table1.webp,captures/desk-seating.png,a904b6997e50eb48f517132f567465e1cc6eb95d437644a21126e667929e330a,"crop 1280,750,330,340",330x340,0927cb63de2ee6e1912a3822368006aff21bf485,"Table 1 — elders at 13/12, highlighted as over capacity"
+crop-seat-warning.webp,captures/desk-seating.png,a904b6997e50eb48f517132f567465e1cc6eb95d437644a21126e667929e330a,"crop 70,1520,1560,150",1560x150,0927cb63de2ee6e1912a3822368006aff21bf485,Over-capacity warning with two corrective actions
+crop-seat-map.webp,captures/desk-seating.png,a904b6997e50eb48f517132f567465e1cc6eb95d437644a21126e667929e330a,"crop 78,490,1540,992",1540x992,0927cb63de2ee6e1912a3822368006aff21bf485,"Hall view: occupancy, tables and capacity rings"
+crop-gate-party.webp,captures/phone-gate-party.png,66e53c9e63c3d68a84f2863b838a4e649b6473e298c915a5e1a590cc32da1215,"crop 24,330,732,650",732x650,0927cb63de2ee6e1912a3822368006aff21bf485,"Arrival: four confirmed, two arrived, two entering now"
+crop-guest-chips.webp,captures/desk-guests.png,e6f8ba0ae463425af36586f243dbbe6649ecc87d876bd39e3c5d5bfe30643399,"crop 720,630,1640,110",1640x110,0927cb63de2ee6e1912a3822368006aff21bf485,Status filters with live counts
+crop-guest-row.webp,captures/desk-guests.png,e6f8ba0ae463425af36586f243dbbe6649ecc87d876bd39e3c5d5bfe30643399,"crop 60,1295,2300,160",2300x160,0927cb63de2ee6e1912a3822368006aff21bf485,Confirmed party without a table: the next action sits in the row
+crop-envelope.webp,captures/phone-guest-cover.png,2a4603b96712107a20310c57f1f9a4f1ee338de34dc8c04c3f2fd2021288aa6c,"crop 40,700,700,560",700x560,0927cb63de2ee6e1912a3822368006aff21bf485,Guest view: the sealed envelope before opening
+archive-candlelit-3d.webp,assets/archive/desktop-wine-candlelit-3d-low.png,4d0fcb42658da3d656c869f296a94707835d3b7769f1e3b6902ca0b6a570a700,full,960x600,archive (studio-design-book/previews),"Retired 3D candlelit environment; design-book preview, capture date unknown"
+archive-face-1.webp,assets/archive/signature-faces.png,5b725e15345993b465422f919ef600bf730fd4495ac228404203641d71df0e7a,"crop (77, 509, 294, 414)",294x414,archive (studio-design-book/previews),"Signature ribbon face 1; design-book preview, capture date unknown"
+archive-face-2.webp,assets/archive/signature-faces.png,5b725e15345993b465422f919ef600bf730fd4495ac228404203641d71df0e7a,"crop (391, 509, 294, 414)",294x414,archive (studio-design-book/previews),"Signature ribbon face 2; design-book preview, capture date unknown"
+archive-face-3.webp,assets/archive/signature-faces.png,5b725e15345993b465422f919ef600bf730fd4495ac228404203641d71df0e7a,"crop (705, 509, 294, 414)",294x414,archive (studio-design-book/previews),"Signature ribbon face 3; design-book preview, capture date unknown"
+archive-face-4.webp,assets/archive/signature-faces.png,5b725e15345993b465422f919ef600bf730fd4495ac228404203641d71df0e7a,"crop (1019, 509, 294, 414)",294x414,archive (studio-design-book/previews),"Signature ribbon face 4; design-book preview, capture date unknown"
+archive-face-5.webp,assets/archive/signature-faces.png,5b725e15345993b465422f919ef600bf730fd4495ac228404203641d71df0e7a,"crop (1333, 509, 294, 414)",294x414,archive (studio-design-book/previews),"Signature ribbon face 5; design-book preview, capture date unknown"
+archive-face-6.webp,assets/archive/signature-faces.png,5b725e15345993b465422f919ef600bf730fd4495ac228404203641d71df0e7a,"crop (1647, 509, 294, 414)",294x414,archive (studio-design-book/previews),"Signature ribbon face 6; design-book preview, capture date unknown"
